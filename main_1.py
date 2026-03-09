@@ -28,6 +28,7 @@ test_surface.fill("White")
 # back = pygame.image.load('unnamed-15-1-1536x909.png')
 back = pygame.image.load("code_game_back.jpg")
 
+
 # даємо назву вікну гри
 pygame.display.set_caption("Kryyivka Game")
 
